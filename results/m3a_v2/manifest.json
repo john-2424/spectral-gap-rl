@@ -1,0 +1,7 @@
+{
+  "config": {
+    "ckpt": "runs/m3a_v2/best.pt",
+    "n": 20,
+    "episode_len": 64
+  }
+}

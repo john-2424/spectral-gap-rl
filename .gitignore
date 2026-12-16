@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Training outputs (checkpoints are not distributed)
+runs/
+*.pt
+*.ckpt
+
+# LaTeX build files
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.pdf
+
+# Secrets and machine files
+.env
+hosts.env
+
+# OS / sync clutter
+.DS_Store
+desktop.ini
+Thumbs.db

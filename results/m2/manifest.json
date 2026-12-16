@@ -1,0 +1,7 @@
+{
+  "config": {
+    "ckpt": "runs/m2/best.pt",
+    "family": "ring",
+    "n": 20
+  }
+}

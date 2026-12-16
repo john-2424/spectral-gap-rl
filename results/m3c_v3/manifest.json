@@ -1,0 +1,5 @@
+{
+  "config": {
+    "ckpt": "runs/m3c_v3/best.pt"
+  }
+}
