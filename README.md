@@ -9,7 +9,7 @@
 
 *$\lambda_2$ by weighting policy on the seed-0 Erdős–Rényi graph ($n = 20$, budget $B = 25$). The dashed line is the SDP optimum.*
 
-Designed and led by Shrikrishna Rajule. Graduate course project, Spring 2026.
+Designed and led by Shrikrishna Rajule.
 
 ---
 
